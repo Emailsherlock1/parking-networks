@@ -51,14 +51,18 @@ form. It asks for three example domains and what they share: a nameserver, a
 network, or the page they send visitors to.
 
 We check the example domains with the same review we use for networks we find
-ourselves. If they hold, the network goes into the lists and appears here with
-the next export. Either way, the issue gets an answer with the reason.
+ourselves. If they hold and the network has a nameserver or ASN of its own, that
+goes into the lists and appears here with the next export. A network we can
+only tell by the page it sends visitors to does not fit these lists, which hold
+no redirect targets. Either way, the issue gets an answer with the reason.
 
 ## Using the data
 
 The parked-domain lookup in the HostSherlock API (`GET /v1/domains/{domain}/parking`,
-see the [API reference](https://www.hostsherlock.com/api/docs)) reads the same lists for its
-`network` and `signals` fields.
+see the [API reference](https://www.hostsherlock.com/api/docs)) reads these lists for the nameserver
+and ASN entries in its `signals` field, and for its `network` field when the
+network comes from the ASN list. Its other signals and network names come from
+detection rules we keep internal.
 
 The totals are also available as a [CSV download](https://www.hostsherlock.com/resources/parked_domain_spoofing.csv) next to the
 report.

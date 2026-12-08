@@ -1,0 +1,56 @@
+name: Report a parking network
+description: A company that parks or sells domains and is missing from these lists.
+title: "Parking network: "
+labels: ["network-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. We check the example domains live, so please pick
+        domains that show a parking or "for sale" page right now.
+  - type: input
+    id: network
+    attributes:
+      label: Network or company
+      description: The company behind the parking pages, if you know it.
+      placeholder: Example Parking Ltd.
+    validations:
+      required: false
+  - type: textarea
+    id: domains
+    attributes:
+      label: Three example domains
+      description: One per line. Three different names, not variants of one name (not example.com and www.example.com).
+      placeholder: |
+        first-example.com
+        second-example.net
+        third-example.org
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: shared
+    attributes:
+      label: What the domains share
+      options:
+        - Nameserver
+        - Network (ASN) of the A record
+        - Page visitors are sent to (redirect target)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: The shared value
+      description: The nameserver hostname, the ASN, or the host visitors end up on. Leave empty if you chose "Not sure".
+      placeholder: ns1.example-parking.com · AS64500 · lander.example-parking.com
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: How you found it
+      description: Anything else that helps, such as how many domains you have seen on it.
+    validations:
+      required: false

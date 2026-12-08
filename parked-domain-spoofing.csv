@@ -1,0 +1,16 @@
+snapshot_date,metric,domains,share_of_parked_pct
+2026-12-08,parked_domains,55595,100
+2026-12-08,dmarc_record,8897,16
+2026-12-08,dmarc_enforced,5719,10.3
+2026-12-08,dmarc_not_enforced,49876,89.7
+2026-12-08,spf_record,37460,67.4
+2026-12-08,spf_ends_in_fail_all,29642,53.3
+2026-12-08,spf_only_fail_all,19294,34.7
+2026-12-08,null_mx,14057,25.3
+2026-12-08,spf_only_fail_all_and_null_mx,13935,25.1
+2026-12-08,all_three,163,0.3
+2026-12-08,mail_server,23078,41.5
+2026-12-08,mail_server_dmarc_enforced,3205,5.8
+2026-12-08,null_mx_dmarc_enforced,164,0.3
+2026-12-08,no_mx,18460,33.2
+2026-12-08,no_mx_dmarc_enforced,2350,4.2
